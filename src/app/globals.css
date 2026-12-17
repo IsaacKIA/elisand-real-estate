@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #0c1428;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  /* Elisand Logo Brand Palette — Refined Architectural Monograph */
+  --color-navy-950: #071544;
+  --color-navy-900: #0b1f7a;
+  --color-navy-800: #142e9c;
+  --color-navy-700: #1e3fb8;
+  --color-navy-100: #e2e8f8;
+  --color-navy-50: #f2f5fc;
+
+  --color-crimson-700: #9f1117;
+  --color-crimson-600: #c8161d;
+  --color-crimson-500: #d9262d;
+  --color-crimson-100: #fde8e8;
+  --color-crimson-50: #fef5f5;
+
+  --color-teal-700: #1f4f58;
+  --color-teal-600: #2b6b76;
+  --color-teal-100: #d8ecee;
+  --color-teal-50: #eff6f7;
+
+  /* Warm Architectural Stone & Paper Neutrals (Human, Tactile) */
+  --color-surface: #f6f4f0;
+  --color-surface-alt: #ece8e1;
+
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-fraunces), ui-serif, Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Subtle horizontal scrollbar hiding for mobile swipe galleries */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
