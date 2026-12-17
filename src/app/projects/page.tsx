@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { ProjectsGrid } from "@/components/ProjectsGrid";
 import type { Metadata } from "next";
 
@@ -10,19 +11,31 @@ export const metadata: Metadata = {
 export default function ProjectsPage() {
   return (
     <div className="bg-white">
-      <section className="bg-surface border-b border-slate-900/10 py-16 lg:py-24">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="max-w-3xl">
-            <p className="text-[11px] uppercase tracking-[0.22em] text-crimson-600 font-semibold mb-4">
-              Selected Track Record
+      {/* Cinematic Photographic Hero */}
+      <section className="relative bg-navy-950 text-white py-20 lg:py-28 overflow-hidden">
+        <div className="absolute inset-0">
+          <Image
+            src="/images/church-project.jpg"
+            alt="C.O.P Great Faith Assembly church building in Cape Coast"
+            fill
+            priority
+            className="object-cover opacity-35"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-navy-950 via-navy-950/88 to-navy-950/45" />
+        </div>
+
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-2xl space-y-5">
+            <p className="text-[11px] uppercase tracking-[0.22em] text-teal-100 font-semibold">
+              Selected Track Record · Cape Coast & Central Region
             </p>
-            <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-medium text-navy-950 tracking-tight leading-[1.06]">
+            <h1 className="font-serif text-4xl sm:text-6xl font-medium tracking-tight leading-[1.05]">
               Proof matters more than promises.
             </h1>
-            <p className="text-slate-600 mt-5 text-base sm:text-lg leading-relaxed max-w-2xl">
-              Every project represents a family, congregation, or organisation that
-              trusted us with their budget. Select any build below to inspect its scope
-              and delivery details.
+            <div className="w-12 h-[2px] bg-crimson-500" />
+            <p className="text-base sm:text-lg text-white/80 leading-relaxed">
+              Select any project below to inspect its scope, location, and delivery
+              highlights.
             </p>
           </div>
         </div>

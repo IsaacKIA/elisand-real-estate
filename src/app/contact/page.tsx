@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { MapPin, Phone, MessageCircle, Clock } from "lucide-react";
 import { COMPANY } from "@/data/elisand";
 import { ContactForm } from "@/components/ContactForm";
@@ -12,18 +13,31 @@ export const metadata: Metadata = {
 export default function ContactPage() {
   return (
     <div className="bg-surface min-h-screen">
-      <section className="bg-white border-b border-slate-900/10 py-16 lg:py-24">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="max-w-2xl">
-            <p className="text-[11px] uppercase tracking-[0.22em] text-crimson-600 font-semibold mb-4">
-              Start with a conversation
+      {/* Cinematic Photographic Hero */}
+      <section className="relative bg-navy-950 text-white py-20 lg:py-28 overflow-hidden">
+        <div className="absolute inset-0">
+          <Image
+            src="/images/hero-home.jpg"
+            alt="Elisand Cape Coast residential build"
+            fill
+            priority
+            className="object-cover opacity-30"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-navy-950 via-navy-950/88 to-navy-950/45" />
+        </div>
+
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-2xl space-y-5">
+            <p className="text-[11px] uppercase tracking-[0.22em] text-teal-100 font-semibold">
+              Start with an honest conversation
             </p>
-            <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-medium text-navy-950 tracking-tight leading-[1.06]">
+            <h1 className="font-serif text-4xl sm:text-6xl font-medium tracking-tight leading-[1.05]">
               Let us walk the site together.
             </h1>
-            <p className="text-slate-600 mt-5 text-base sm:text-lg leading-relaxed">
-              Visit our office off CCTU Road in Cape Coast, call us directly, or send your
-              project details below—whether you are around the corner or overseas.
+            <div className="w-12 h-[2px] bg-crimson-500" />
+            <p className="text-base sm:text-lg text-white/80 leading-relaxed">
+              Visit our Cape Coast office off CCTU Road, call us directly, or send your
+              project details below.
             </p>
           </div>
         </div>
