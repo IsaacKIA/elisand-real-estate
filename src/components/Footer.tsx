@@ -134,6 +134,16 @@ export function Footer() {
               </Link>
             </li>
             <li>
+              <Link href="/careers" className="hover:text-white transition-colors">
+                Work with Us (Careers)
+              </Link>
+            </li>
+            <li>
+              <Link href="/publications" className="hover:text-white transition-colors">
+                Publications & Guides
+              </Link>
+            </li>
+            <li>
               <Link href="/contact" className="hover:text-white transition-colors">
                 Contact
               </Link>

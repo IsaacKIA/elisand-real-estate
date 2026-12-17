@@ -13,13 +13,27 @@ import {
   type ServiceItem,
 } from "@/data/elisand";
 
+const ABOUT_WHO_WE_ARE = [
+  { href: "/about#overview", label: "Company Overview", desc: "Our Cape Coast story since 2010" },
+  { href: "/about#vision", label: "Vision, Mission & Goals", desc: "Where Elisand is going next" },
+  { href: "/about#leadership", label: "Leadership & People", desc: "Ing. Elisha Donkor & our teams" },
+  { href: "/about#values", label: "Our Values & Commitments", desc: "What you can hold us to in writing" },
+];
+
+const ABOUT_IMPACT_LINKS = [
+  { href: "/about#community", label: "Community & Training", desc: "Donkese Festival, UCC & interns" },
+  { href: "/about#credentials", label: "Corporate Credentials", desc: "Incorporation, TCC, SSNIT & GhIE" },
+  { href: "/careers", label: "Work with Us (Careers)", desc: "Open roles, artisans & internships" },
+  { href: "/publications", label: "Publications & Guides", desc: "Building guides & company dossiers" },
+];
+
 export function Navbar() {
   const pathname = usePathname();
   const isHome = pathname === "/";
-  const [megaOpen, setMegaOpen] = useState(false);
+  const [activeMenu, setActiveMenu] = useState<"about" | "services" | null>(null);
   const [hoveredService, setHoveredService] = useState<ServiceItem>(SERVICES[0]);
   const [mobileOpen, setMobileOpen] = useState(false);
-  const [mobileServicesOpen, setMobileServicesOpen] = useState(true);
+  const [mobileSection, setMobileSection] = useState<"about" | "services" | null>("services");
   const [scrolled, setScrolled] = useState(false);
   const closeTimeout = useRef<ReturnType<typeof setTimeout> | null>(null);
 
@@ -31,29 +45,32 @@ export function Navbar() {
   }, []);
 
   useEffect(() => {
-    setMegaOpen(false);
+    setActiveMenu(null);
     setMobileOpen(false);
   }, [pathname]);
 
-  const openMega = () => {
+  const openMenu = (menu: "about" | "services") => {
     if (closeTimeout.current) clearTimeout(closeTimeout.current);
-    setMegaOpen(true);
+    setActiveMenu(menu);
   };
 
-  const scheduleCloseMega = () => {
-    closeTimeout.current = setTimeout(() => setMegaOpen(false), 160);
+  const scheduleClose = () => {
+    closeTimeout.current = setTimeout(() => setActiveMenu(null), 160);
   };
 
-  const navLinks = [
+  const directLinks = [
     { href: "/shop", label: "Sales Shop" },
-    { href: "/how-we-work", label: "How We Work" },
     { href: "/projects", label: "Projects" },
     { href: "/diaspora", label: "Diaspora" },
-    { href: "/about", label: "About" },
+    { href: "/publications", label: "Publications" },
   ];
 
-  // Transparent over the dark full-bleed Hero on Home until scrolled or menu open
-  const isTransparent = isHome && !scrolled && !megaOpen && !mobileOpen;
+  const isAboutActive =
+    pathname.startsWith("/about") ||
+    pathname.startsWith("/careers") ||
+    pathname.startsWith("/how-we-work");
+
+  const isTransparent = isHome && !scrolled && !activeMenu && !mobileOpen;
 
   return (
     <header
@@ -99,42 +116,74 @@ export function Navbar() {
 
           {/* Desktop Navigation */}
           <nav
-            className="hidden lg:flex items-center gap-1"
+            className="hidden lg:flex items-center gap-0.5"
             aria-label="Main navigation"
           >
+            {/* About Us Mega Menu Trigger */}
             <div
               className="relative"
-              onMouseEnter={openMega}
-              onMouseLeave={scheduleCloseMega}
+              onMouseEnter={() => openMenu("about")}
+              onMouseLeave={scheduleClose}
             >
               <button
                 type="button"
-                onClick={() => setMegaOpen((v) => !v)}
-                aria-expanded={megaOpen}
-                className={`px-4 py-2 text-[13px] font-medium tracking-wide inline-flex items-center gap-1.5 transition-colors cursor-pointer ${
+                onClick={() =>
+                  setActiveMenu((v) => (v === "about" ? null : "about"))
+                }
+                aria-expanded={activeMenu === "about"}
+                className={`px-3.5 py-2 text-[13px] font-medium tracking-wide inline-flex items-center gap-1.5 transition-colors cursor-pointer ${
                   isTransparent
                     ? "text-white/90 hover:text-white"
-                    : megaOpen || pathname.startsWith("/services")
+                    : activeMenu === "about" || isAboutActive
                     ? "text-crimson-600"
                     : "text-slate-800 hover:text-navy-900"
                 }`}
               >
-                Services
+                About Us
                 <ChevronDown
                   className={`w-3.5 h-3.5 transition-transform duration-200 ${
-                    megaOpen ? "rotate-180" : ""
+                    activeMenu === "about" ? "rotate-180" : ""
                   }`}
                 />
               </button>
             </div>
 
-            {navLinks.map((item) => {
-              const active = pathname === item.href;
+            {/* Services Mega Menu Trigger */}
+            <div
+              className="relative"
+              onMouseEnter={() => openMenu("services")}
+              onMouseLeave={scheduleClose}
+            >
+              <button
+                type="button"
+                onClick={() =>
+                  setActiveMenu((v) => (v === "services" ? null : "services"))
+                }
+                aria-expanded={activeMenu === "services"}
+                className={`px-3.5 py-2 text-[13px] font-medium tracking-wide inline-flex items-center gap-1.5 transition-colors cursor-pointer ${
+                  isTransparent
+                    ? "text-white/90 hover:text-white"
+                    : activeMenu === "services" || pathname.startsWith("/services")
+                    ? "text-crimson-600"
+                    : "text-slate-800 hover:text-navy-900"
+                }`}
+              >
+                What We Do
+                <ChevronDown
+                  className={`w-3.5 h-3.5 transition-transform duration-200 ${
+                    activeMenu === "services" ? "rotate-180" : ""
+                  }`}
+                />
+              </button>
+            </div>
+
+            {directLinks.map((item) => {
+              const active = pathname.startsWith(item.href);
               return (
                 <Link
                   key={item.href}
                   href={item.href}
-                  className={`px-4 py-2 text-[13px] font-medium tracking-wide transition-colors ${
+                  className={`px-3.5 py-2 text-[13px] font-medium tracking-wide transition-colors ${
                     isTransparent
                       ? active
                         ? "text-white underline underline-offset-8 decoration-crimson-500"
@@ -190,21 +239,131 @@ export function Navbar() {
         </div>
       </div>
 
-      {/* Architectural Desktop Services Mega Menu */}
+      {/* DESKTOP ABOUT US MEGA MENU */}
       <AnimatePresence>
-        {megaOpen && (
+        {activeMenu === "about" && (
           <motion.div
             initial={{ opacity: 0, y: -6 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -4 }}
             transition={{ duration: 0.2, ease: "easeOut" }}
-            onMouseEnter={openMega}
-            onMouseLeave={scheduleCloseMega}
+            onMouseEnter={() => openMenu("about")}
+            onMouseLeave={scheduleClose}
             className="hidden lg:block absolute left-0 right-0 top-full bg-white border-b border-slate-200 shadow-[0_28px_70px_rgba(7,21,68,0.14)]"
           >
             <div className="max-w-7xl mx-auto px-8 py-10">
               <div className="grid grid-cols-12 gap-10">
-                {/* 3 Editorial Columns */}
+                {/* Col 1: Who We Are */}
+                <div className="col-span-4">
+                  <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-slate-400 pb-3 mb-3 border-b border-slate-200">
+                    01 / Who We Are
+                  </p>
+                  <ul className="space-y-1">
+                    {ABOUT_WHO_WE_ARE.map((item) => (
+                      <li key={item.href}>
+                        <Link
+                          href={item.href}
+                          onClick={() => setActiveMenu(null)}
+                          className="group block py-2.5 px-2 -mx-2 hover:bg-surface transition-colors"
+                        >
+                          <span className="block text-sm font-semibold text-navy-950 group-hover:text-crimson-600 transition-colors">
+                            {item.label}
+                          </span>
+                          <span className="block text-xs text-slate-500 mt-0.5">
+                            {item.desc}
+                          </span>
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
+                {/* Col 2: Trust, Careers & Publications */}
+                <div className="col-span-4">
+                  <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-slate-400 pb-3 mb-3 border-b border-slate-200">
+                    02 / People, Careers & Insights
+                  </p>
+                  <ul className="space-y-1">
+                    {ABOUT_IMPACT_LINKS.map((item) => (
+                      <li key={item.href}>
+                        <Link
+                          href={item.href}
+                          onClick={() => setActiveMenu(null)}
+                          className="group block py-2.5 px-2 -mx-2 hover:bg-surface transition-colors"
+                        >
+                          <span className="block text-sm font-semibold text-navy-950 group-hover:text-crimson-600 transition-colors">
+                            {item.label}
+                          </span>
+                          <span className="block text-xs text-slate-500 mt-0.5">
+                            {item.desc}
+                          </span>
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
+                {/* Col 3: Editorial Company Spotlight */}
+                <div className="col-span-4 border-l border-slate-200 pl-8 flex flex-col justify-between">
+                  <div>
+                    <div className="relative h-40 w-full overflow-hidden bg-surface mb-4">
+                      <Image
+                        src="/images/site-supervision.jpg"
+                        alt="Elisand engineering leadership on site"
+                        fill
+                        className="object-cover"
+                      />
+                    </div>
+                    <p className="text-[10px] uppercase tracking-[0.2em] text-teal-700 font-semibold">
+                      Cape Coast · Since {COMPANY.since}
+                    </p>
+                    <h4 className="font-serif text-xl font-medium text-navy-950 mt-1">
+                      Building with Integrity. Delivering with Excellence.
+                    </h4>
+                    <p className="text-sm text-slate-600 mt-2 leading-relaxed">
+                      Led by {COMPANY.ceo}, Elisand employs local artisans, trains
+                      architectural interns, and builds to finish.
+                    </p>
+                  </div>
+
+                  <div className="mt-5 pt-4 border-t border-slate-200 flex items-center justify-between">
+                    <Link
+                      href="/careers"
+                      onClick={() => setActiveMenu(null)}
+                      className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-crimson-600 hover:text-crimson-700"
+                    >
+                      Work with Us
+                      <ArrowRight className="w-3.5 h-3.5" />
+                    </Link>
+                    <Link
+                      href="/how-we-work"
+                      onClick={() => setActiveMenu(null)}
+                      className="text-xs font-medium text-slate-500 hover:text-navy-950"
+                    >
+                      How We Work →
+                    </Link>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
+
+      {/* DESKTOP SERVICES ("WHAT WE DO") MEGA MENU */}
+      <AnimatePresence>
+        {activeMenu === "services" && (
+          <motion.div
+            initial={{ opacity: 0, y: -6 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -4 }}
+            transition={{ duration: 0.2, ease: "easeOut" }}
+            onMouseEnter={() => openMenu("services")}
+            onMouseLeave={scheduleClose}
+            className="hidden lg:block absolute left-0 right-0 top-full bg-white border-b border-slate-200 shadow-[0_28px_70px_rgba(7,21,68,0.14)]"
+          >
+            <div className="max-w-7xl mx-auto px-8 py-10">
+              <div className="grid grid-cols-12 gap-10">
                 <div className="col-span-8 grid grid-cols-3 gap-8">
                   {SERVICE_CATEGORIES.map((category, catIdx) => {
                     const items = SERVICES.filter((s) => s.category === category);
@@ -221,6 +380,7 @@ export function Navbar() {
                                 <Link
                                   href={`/services/${service.slug}`}
                                   onMouseEnter={() => setHoveredService(service)}
+                                  onClick={() => setActiveMenu(null)}
                                   className={`group block py-2.5 px-2 -mx-2 transition-colors ${
                                     isSelected ? "bg-surface" : "hover:bg-surface/60"
                                   }`}
@@ -247,7 +407,6 @@ export function Navbar() {
                   })}
                 </div>
 
-                {/* Large Sharp-Edged Editorial Preview */}
                 <div className="col-span-4 border-l border-slate-200 pl-8 flex flex-col justify-between">
                   <div>
                     <div className="relative h-44 w-full overflow-hidden bg-surface mb-4">
@@ -255,7 +414,7 @@ export function Navbar() {
                         src={hoveredService.image}
                         alt={hoveredService.title}
                         fill
-                        className="object-cover transition-transform duration-700"
+                        className="object-cover object-top transition-transform duration-700"
                       />
                     </div>
                     <p className="text-[10px] uppercase tracking-[0.2em] text-teal-700 font-semibold">
@@ -272,6 +431,7 @@ export function Navbar() {
                   <div className="mt-6 pt-4 border-t border-slate-200 flex items-center justify-between">
                     <Link
                       href={`/services/${hoveredService.slug}`}
+                      onClick={() => setActiveMenu(null)}
                       className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-crimson-600 hover:text-crimson-700"
                     >
                       Explore service
@@ -279,6 +439,7 @@ export function Navbar() {
                     </Link>
                     <Link
                       href="/services"
+                      onClick={() => setActiveMenu(null)}
                       className="text-xs font-medium text-slate-500 hover:text-navy-950"
                     >
                       All 8 services →
@@ -301,33 +462,69 @@ export function Navbar() {
             transition={{ duration: 0.22 }}
             className="lg:hidden overflow-hidden bg-white border-t border-slate-200 max-h-[80vh] overflow-y-auto"
           >
-            <div className="px-5 py-6 space-y-5">
-              {/* Services Accordion */}
+            <div className="px-5 py-6 space-y-4">
+              {/* Mobile About Accordion */}
               <div className="border-b border-slate-200 pb-4">
                 <button
                   type="button"
-                  onClick={() => setMobileServicesOpen((v) => !v)}
+                  onClick={() =>
+                    setMobileSection((v) => (v === "about" ? null : "about"))
+                  }
                   className="w-full py-2 flex items-center justify-between text-left font-serif text-xl font-semibold text-navy-950"
                 >
-                  <span>Services</span>
+                  <span>About Us</span>
                   <ChevronDown
                     className={`w-4 h-4 transition-transform ${
-                      mobileServicesOpen ? "rotate-180 text-crimson-600" : ""
+                      mobileSection === "about" ? "rotate-180 text-crimson-600" : ""
                     }`}
                   />
                 </button>
-                {mobileServicesOpen && (
+                {mobileSection === "about" && (
+                  <div className="mt-2 divide-y divide-slate-100">
+                    {[...ABOUT_WHO_WE_ARE, ...ABOUT_IMPACT_LINKS].map((item) => (
+                      <Link
+                        key={item.href}
+                        href={item.href}
+                        onClick={() => setMobileOpen(false)}
+                        className="py-2.5 flex items-center justify-between text-sm font-medium text-navy-950"
+                      >
+                        <span>{item.label}</span>
+                        <ArrowRight className="w-3.5 h-3.5 text-slate-400" />
+                      </Link>
+                    ))}
+                  </div>
+                )}
+              </div>
+
+              {/* Mobile What We Do Accordion */}
+              <div className="border-b border-slate-200 pb-4">
+                <button
+                  type="button"
+                  onClick={() =>
+                    setMobileSection((v) => (v === "services" ? null : "services"))
+                  }
+                  className="w-full py-2 flex items-center justify-between text-left font-serif text-xl font-semibold text-navy-950"
+                >
+                  <span>What We Do</span>
+                  <ChevronDown
+                    className={`w-4 h-4 transition-transform ${
+                      mobileSection === "services" ? "rotate-180 text-crimson-600" : ""
+                    }`}
+                  />
+                </button>
+                {mobileSection === "services" && (
                   <div className="mt-3 space-y-4">
                     {SERVICE_CATEGORIES.map((category) => (
                       <div key={category}>
                         <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-slate-400 mb-2">
                           {category}
                         </p>
-                        <div className="grid grid-cols-1 divide-y divide-slate-100">
+                        <div className="divide-y divide-slate-100">
                           {SERVICES.filter((s) => s.category === category).map((s) => (
                             <Link
                               key={s.slug}
                               href={`/services/${s.slug}`}
+                              onClick={() => setMobileOpen(false)}
                               className="py-2.5 flex items-center justify-between text-sm font-medium text-navy-950"
                             >
                               <span>{s.shortTitle}</span>
@@ -341,12 +538,13 @@ export function Navbar() {
                 )}
               </div>
 
-              {/* Primary Pages */}
+              {/* Direct Pages */}
               <div className="divide-y divide-slate-100">
-                {navLinks.map((item) => (
+                {directLinks.map((item) => (
                   <Link
                     key={item.href}
                     href={item.href}
+                    onClick={() => setMobileOpen(false)}
                     className="py-3.5 flex items-center justify-between font-serif text-lg font-medium text-navy-950"
                   >
                     <span>{item.label}</span>
