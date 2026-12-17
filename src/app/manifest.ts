@@ -13,9 +13,9 @@ export default function manifest(): MetadataRoute.Manifest {
     theme_color: "#06113c",
     icons: [
       {
-        src: "/images/elisand-logo.jpg",
+        src: "/images/7.png",
         sizes: "512x512",
-        type: "image/jpeg",
+        type: "image/png",
       },
     ],
   };

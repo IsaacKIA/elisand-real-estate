@@ -48,23 +48,19 @@ export function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10">
         {/* Brand */}
         <div className="lg:col-span-4 space-y-5">
-          <div className="flex items-center gap-3.5">
-            <div className="w-11 h-11 bg-white p-0.5 flex items-center justify-center shrink-0">
-              <Image
-                src="/images/7.png"
-                alt="Elisand Real Estate Co. Ltd."
-                width={42}
-                height={42}
-                className="object-contain"
-              />
-            </div>
-            <div>
-              <p className="font-serif text-xl font-medium text-white">Elisand</p>
-              <p className="text-[11px] uppercase tracking-[0.16em] text-white/60">
-                {COMPANY.name}
-              </p>
-            </div>
-          </div>
+          <Link
+            href="/"
+            aria-label="Elisand Real Estate Co. Ltd."
+            className="inline-block bg-white px-3 py-1.5"
+          >
+            <Image
+              src="/images/7.png"
+              alt="Elisand Real Estate Co. Ltd."
+              width={140}
+              height={60}
+              className="h-14 w-auto object-contain"
+            />
+          </Link>
           <p className="text-sm text-white/70 leading-relaxed max-w-sm">
             {COMPANY.tagline} Ghanaian-owned construction, design, materials, real
             estate, water, and equipment firm based in Cape Coast.

@@ -94,33 +94,27 @@ export function Navbar() {
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="h-20 flex items-center justify-between gap-4">
-          {/* Logo */}
-          <Link href="/" className="flex items-center gap-3.5 group shrink-0">
-            <div className="relative w-11 h-11 bg-white p-0.5 border border-slate-200/80 flex items-center justify-center shrink-0">
+          {/* Brand Identity — Elisand Logo */}
+          <Link
+            href="/"
+            aria-label="Elisand Real Estate Co. Ltd. — Home"
+            className="flex items-center shrink-0 group"
+          >
+            <div
+              className={`relative transition-all duration-300 flex items-center justify-center ${
+                isTransparent
+                  ? "bg-white px-2.5 py-1 shadow-sm"
+                  : "bg-transparent px-0 py-0"
+              }`}
+            >
               <Image
                 src="/images/7.png"
-                alt="Elisand Real Estate Co. Ltd."
-                width={44}
-                height={44}
-                className="object-contain"
+                alt="Elisand Real Estate"
+                width={130}
+                height={56}
+                className="h-12 sm:h-14 w-auto object-contain"
                 priority
               />
-            </div>
-            <div className="leading-tight">
-              <span
-                className={`block font-serif text-xl font-semibold tracking-tight transition-colors ${
-                  isTransparent ? "text-white" : "text-navy-950"
-                }`}
-              >
-                Elisand
-              </span>
-              <span
-                className={`block text-[10px] uppercase tracking-[0.22em] font-medium transition-colors ${
-                  isTransparent ? "text-white/75" : "text-slate-500"
-                }`}
-              >
-                Cape Coast · Since 2010
-              </span>
             </div>
           </Link>
 
