@@ -70,7 +70,7 @@ export const SHOP_ITEMS: ShopItem[] = [
     location: "Off CCTU Road, Cape Coast",
     priceGHS: 85000,
     unit: "per 70 × 100 ft plot",
-    image: "/images/land-plot.jpg",
+    image: "/images/land.png",
     badge: "Site Plan & Indenture Ready",
     specs: ["70 × 100 ft demarcated", "Graded access road", "Electricity & water nearby", "Litigation-free check"],
     summary:
@@ -86,11 +86,11 @@ export const SHOP_ITEMS: ShopItem[] = [
     location: "Elmina Corridor, Central Region",
     priceGHS: 160000,
     unit: "for 2 adjoining plots",
-    image: "/images/land-plot.jpg",
+    image: "/images/land%201.png",
     badge: "Diaspora Favourite",
     specs: ["140 × 100 ft combined", "Good drainage elevation", "15 mins to Cape Coast", "Video site walk available"],
     summary:
-      "Generous two-plot parcel suited for a spacious compound home, guest house, or small apartment block with easy highway access.",
+      "Generous two-plot green parcel suited for a spacious compound home, guest house, or small apartment block with easy highway access.",
   },
   {
     id: "land-abura-commercial",
@@ -101,12 +101,28 @@ export const SHOP_ITEMS: ShopItem[] = [
     status: "Limited",
     location: "Abura Environs, Cape Coast",
     priceGHS: null,
-    unit: "0.5 Acre parcel",
-    image: "/images/land-plot.jpg",
+    unit: "0.5 Acre roadside parcel",
+    image: "/images/land%203.png",
     badge: "Commercial & Church Suitable",
-    specs: ["0.5 Acre frontage", "High-visibility access", "Suitable for church, school, or offices"],
+    specs: ["0.5 Acre highway frontage", "High-visibility access", "Suitable for church, school, or offices"],
     summary:
-      "Well-positioned half-acre parcel with strong road access—inspected by our engineering team for straightforward foundation work.",
+      "Well-positioned half-acre roadside parcel with clear demarcation—inspected by our engineering team for straightforward foundation work.",
+  },
+  {
+    id: "land-central-acreage",
+    title: "Estate & Development Acreage — Central Region",
+    category: "Land & Plots",
+    mode: "inspection",
+    listingType: "For Sale",
+    status: "Available",
+    location: "Cape Coast — Winneba Corridor",
+    priceGHS: 420000,
+    unit: "per 2-acre development block",
+    image: "/images/land%204.png",
+    badge: "Developer & Estate Ready",
+    specs: ["2-Acre contiguous block", "Clear dry terrain", "Survey & site plan ready", "Ideal for gated homes or farm"],
+    summary:
+      "Open, dry development acreage suited for real estate developers, institutional campuses, or long-term land banking in the Central Region.",
   },
 
   // PROPERTIES

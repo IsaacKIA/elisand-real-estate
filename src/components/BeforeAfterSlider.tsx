@@ -5,10 +5,10 @@ import Image from "next/image";
 import { MoveHorizontal } from "lucide-react";
 
 export function BeforeAfterSlider({
-  beforeImage = "/images/land-plot.jpg",
+  beforeImage = "/images/land.png",
   afterImage = "/images/hero-home.jpg",
-  beforeLabel = "Day 01 · Bare Surveyed Plot",
-  afterLabel = "Handover · Finished Property",
+  beforeLabel = "Day 01 · Demarcated Plot",
+  afterLabel = "Handover · Finished Home",
 }: {
   beforeImage?: string;
   afterImage?: string;

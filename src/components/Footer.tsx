@@ -51,7 +51,7 @@ export function Footer() {
           <div className="flex items-center gap-3.5">
             <div className="w-11 h-11 bg-white p-0.5 flex items-center justify-center shrink-0">
               <Image
-                src="/images/elisand-logo.jpg"
+                src="/images/7.png"
                 alt="Elisand Real Estate Co. Ltd."
                 width={42}
                 height={42}

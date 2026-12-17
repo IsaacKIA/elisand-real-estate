@@ -15,10 +15,10 @@ import { FaqJsonLd } from "@/components/JsonLd";
 
 export default function HomePage() {
   const shopShowcase = [
-    SHOP_ITEMS[0], // Serviced Land Plot
-    SHOP_ITEMS[3], // 3-Bed Bungalow
-    SHOP_ITEMS[5], // 6" Solid Blocks
-    SHOP_ITEMS[8], // Concrete Mixer Hire/Sale
+    SHOP_ITEMS[0], // Serviced Land Plot (land.png)
+    SHOP_ITEMS[4], // 3-Bed Bungalow
+    SHOP_ITEMS[6], // 6" Solid Blocks
+    SHOP_ITEMS[9], // Concrete Mixer Hire/Sale
   ];
 
   const [leadProject, ...otherProjects] = PROJECTS.filter((p) => p.featured);
@@ -82,6 +82,46 @@ export default function HomePage() {
                     </p>
                   </div>
                 </div>
+              </div>
+            </div>
+
+            {/* Human & Urban Visual Triptych */}
+            <div className="mt-16 grid grid-cols-1 md:grid-cols-12 gap-5">
+              <div className="md:col-span-6 relative aspect-[16/10] overflow-hidden bg-surface-alt group">
+                <Image
+                  src="/images/City%20view.png"
+                  alt="Growing coastal urban development in West Africa"
+                  fill
+                  className="object-cover group-hover:scale-105 transition-transform duration-700"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-navy-950/75 via-transparent to-transparent" />
+                <p className="absolute bottom-4 left-5 right-5 text-white text-xs sm:text-sm font-medium">
+                  Cities are growing fast — urbanisation is projected to pass 72% by 2050.
+                </p>
+              </div>
+              <div className="md:col-span-3 relative aspect-[4/4] md:aspect-auto overflow-hidden bg-surface-alt group">
+                <Image
+                  src="/images/New%20House%20for%20family.png"
+                  alt="Happy Ghanaian couple holding new house keys"
+                  fill
+                  className="object-cover object-top group-hover:scale-105 transition-transform duration-700"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-navy-950/75 via-transparent to-transparent" />
+                <p className="absolute bottom-4 left-4 right-4 text-white text-xs font-medium">
+                  Keys in hand — built to finish.
+                </p>
+              </div>
+              <div className="md:col-span-3 relative aspect-[4/4] md:aspect-auto overflow-hidden bg-surface-alt group">
+                <Image
+                  src="/images/Own%20a%20property%20now.png"
+                  alt="Couple celebrating moving into their finished home"
+                  fill
+                  className="object-cover object-top group-hover:scale-105 transition-transform duration-700"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-navy-950/75 via-transparent to-transparent" />
+                <p className="absolute bottom-4 left-4 right-4 text-white text-xs font-medium">
+                  Peace of mind on moving day.
+                </p>
               </div>
             </div>
           </ArchitecturalReveal>

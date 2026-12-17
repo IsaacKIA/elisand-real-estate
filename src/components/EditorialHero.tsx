@@ -25,7 +25,7 @@ const CHAPTERS = [
     headline: "Honest land, cured blocks, and site equipment.",
     subtitle:
       "Walk a surveyed plot in Cape Coast in person or via live video from abroad—or order properly cured blocks and hire well-serviced mixers and scaffolding straight from our yard.",
-    image: "/images/land-plot.jpg",
+    image: "/images/land.png",
     primaryCta: { label: "Explore Sales Shop", href: "/shop" },
     secondaryCta: { label: "Diaspora Desk", href: "/diaspora" },
   },

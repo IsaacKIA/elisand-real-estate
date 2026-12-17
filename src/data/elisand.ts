@@ -221,7 +221,7 @@ export const SERVICES: ServiceItem[] = [
       "Land and property sales, brokerage, acquisition support, and development guidance in Cape Coast and beyond.",
     description:
       "Buying land or property in Ghana should not feel like a gamble. We guide buyers, families, and investors through land acquisition, property brokerage, and development—focusing on verified ownership, practical locations, and long-term value.",
-    image: "/images/hero-home.jpg",
+    image: "/images/Buy%20your%20house%20now.png",
     icon: "home",
     ctaLabel: "Explore Property Options",
     deliverables: [
@@ -268,7 +268,7 @@ export const SERVICES: ServiceItem[] = [
       "Guidance on mortgage readiness, documentation, and preparing applications with lending institutions.",
     description:
       "Housing finance in Ghana can be complicated and intimidating. Many salaried workers and diaspora buyers do not know what banks require or how to structure their paperwork. We walk alongside you to organize your documentation, align your property paperwork, and prepare clear applications for partner lenders.",
-    image: "/images/hero-home.jpg",
+    image: "/images/Property%20mortgage.png",
     icon: "landmark",
     ctaLabel: "Start a Finance Conversation",
     deliverables: [
@@ -511,6 +511,7 @@ export const CLIENT_PROFILES = [
   {
     id: "families",
     label: "Families & First-Time Builders",
+    image: "/images/New%20House%20for%20family.png",
     headline: "You have a plot, a budget, and a lot of questions.",
     body: "You don’t need to speak construction jargon to build a solid home. We sit with you, design to what you can realistically afford, and break the build into clear, protected stages you can fund comfortably.",
     highlights: [
@@ -524,6 +525,7 @@ export const CLIENT_PROFILES = [
   {
     id: "diaspora",
     label: "Diaspora Owners",
+    image: "/images/Family%20Housing%20need.png",
     headline: "Building from abroad shouldn’t require blind faith.",
     body: "Whether you are in the UK, US, Europe, or Canada, you need an accountable firm—not a relative juggling artisans on your behalf. We send regular photo and written progress reports and tie every payment strictly to completed stages.",
     highlights: [
@@ -537,6 +539,7 @@ export const CLIENT_PROFILES = [
   {
     id: "churches",
     label: "Churches & Communities",
+    image: "/images/church-project.jpg",
     headline: "Built for congregations, documented for committees.",
     body: "We understand how church and community projects are funded—through phased contributions and careful stewardship. We plan around committee approvals and keep clean financial and site records every elder or member can follow.",
     highlights: [
@@ -550,6 +553,7 @@ export const CLIENT_PROFILES = [
   {
     id: "institutions",
     label: "Institutions & Businesses",
+    image: "/images/City%20view.png",
     headline: "Structured programmes, formal reporting, dependable delivery.",
     body: "Schools, offices, and commercial clients need predictability. We provide formal bills of quantities, structured work programmes, written delay notices, and verifiable corporate credentials.",
     highlights: [
@@ -563,6 +567,7 @@ export const CLIENT_PROFILES = [
   {
     id: "developers",
     label: "Developers & Investors",
+    image: "/images/Buy%20your%20house%20now.png",
     headline: "One partner for design, blocks, construction, and grounds.",
     body: "Coordinate less and protect your margins. Because Elisand handles architectural design, in-house block production, construction, water systems, and landscaping, you get tighter cost control and smoother handovers.",
     highlights: [

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { ArrowRight, MessageCircle } from "lucide-react";
 import { COMPANY } from "@/data/elisand";
 import { DiasporaReportPreview } from "@/components/DiasporaReportPreview";
@@ -112,6 +113,34 @@ export default function DiasporaPage() {
                 </p>
               </div>
             ))}
+          </div>
+
+          {/* Warm Human Handover Strip */}
+          <div className="mt-16 grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div className="relative aspect-[4/3] overflow-hidden bg-surface-alt">
+              <Image
+                src="/images/Family%20Housing%20need.png"
+                alt="Diaspora couple planning their family home in Ghana"
+                fill
+                className="object-cover object-top"
+              />
+            </div>
+            <div className="relative aspect-[4/3] overflow-hidden bg-surface-alt">
+              <Image
+                src="/images/Property%20mortgage.png"
+                alt="Elisand mortgage and finance facilitation advisor"
+                fill
+                className="object-cover object-top"
+              />
+            </div>
+            <div className="relative aspect-[4/3] overflow-hidden bg-surface-alt">
+              <Image
+                src="/images/Own%20a%20property%20now.png"
+                alt="Homeowners celebrating on handover day"
+                fill
+                className="object-cover object-top"
+              />
+            </div>
           </div>
         </div>
       </section>
