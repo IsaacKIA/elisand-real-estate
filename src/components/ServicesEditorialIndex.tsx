@@ -29,7 +29,7 @@ export function ServicesEditorialIndex() {
                 src={current.image}
                 alt={current.title}
                 fill
-                className="object-cover"
+                className="object-cover object-top"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-navy-950/85 via-navy-950/20 to-transparent" />
               <div className="absolute bottom-7 left-7 right-7 text-white">

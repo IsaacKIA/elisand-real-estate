@@ -49,7 +49,7 @@ export default function DiasporaPage() {
               Diaspora Desk · UK, US, Europe & Canada
             </p>
             <h1 className="font-serif text-4xl sm:text-5xl lg:text-[3.5rem] font-medium tracking-tight leading-[1.06]">
-              Build in Ghana from abroad—without losing sleep or trusting rumours.
+              Build in Ghana from abroad without losing sleep or trusting rumours.
             </h1>
             <p className="text-white/75 text-base sm:text-lg leading-relaxed">
               Every Ghanaian abroad has heard a painful story about money sent home with

@@ -42,6 +42,7 @@ export function ShopMarketplace() {
 
   // Inspection / Video Walk drawer state for Land & Properties
   const [inspectItem, setInspectItem] = useState<ShopItem | null>(null);
+  const [quickViewItem, setQuickViewItem] = useState<ShopItem | null>(null);
   const [inspectMode, setInspectMode] = useState<"In-Person Site Visit" | "Live Video Walk (Diaspora)">(
     "In-Person Site Visit"
   );
@@ -235,8 +236,11 @@ export function ShopMarketplace() {
                 transition={{ duration: 0.28 }}
                 className="group bg-white overflow-hidden border border-slate-900/15 hover:border-navy-950/40 hover:shadow-[0_20px_48px_rgba(7,21,68,0.08)] transition-all flex flex-col"
               >
-                {/* Image */}
-                <div className="relative h-56 w-full bg-surface-alt overflow-hidden">
+                {/* Image (Click to Quick-View) */}
+                <div
+                  onClick={() => setQuickViewItem(item)}
+                  className="relative h-56 w-full bg-surface-alt overflow-hidden cursor-pointer"
+                >
                   <Image
                     src={item.image}
                     alt={item.title}
@@ -283,7 +287,10 @@ export function ShopMarketplace() {
                       </span>
                     </div>
 
-                    <h3 className="font-serif text-xl font-semibold text-navy-950 mt-2 leading-snug">
+                    <h3
+                      onClick={() => setQuickViewItem(item)}
+                      className="font-serif text-xl font-semibold text-navy-950 mt-2 leading-snug cursor-pointer hover:text-crimson-600 transition-colors"
+                    >
                       {item.title}
                     </h3>
 
@@ -345,6 +352,107 @@ export function ShopMarketplace() {
           })}
         </div>
       )}
+
+      {/* QUICK-VIEW LIGHTBOX MODAL */}
+      <AnimatePresence>
+        {quickViewItem && (
+          <>
+            <motion.div
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              exit={{ opacity: 0 }}
+              onClick={() => setQuickViewItem(null)}
+              className="fixed inset-0 bg-navy-950/70 backdrop-blur-xs z-50"
+            />
+            <motion.div
+              initial={{ opacity: 0, scale: 0.96 }}
+              animate={{ opacity: 1, scale: 1 }}
+              exit={{ opacity: 0, scale: 0.96 }}
+              transition={{ duration: 0.2 }}
+              className="fixed inset-4 sm:inset-auto sm:top-1/2 sm:left-1/2 sm:-translate-x-1/2 sm:-translate-y-1/2 sm:w-full sm:max-w-3xl bg-white z-50 shadow-2xl overflow-y-auto max-h-[90vh] border border-slate-200"
+            >
+              <div className="grid grid-cols-1 md:grid-cols-12">
+                <div className="md:col-span-6 relative min-h-[260px] md:min-h-[420px] bg-surface-alt">
+                  <Image
+                    src={quickViewItem.image}
+                    alt={quickViewItem.title}
+                    fill
+                    className="object-cover"
+                  />
+                  <span className="absolute top-4 left-4 px-3 py-1 bg-white/95 text-navy-950 text-[10px] font-semibold uppercase tracking-[0.16em]">
+                    {quickViewItem.listingType}
+                  </span>
+                </div>
+                <div className="md:col-span-6 p-6 sm:p-8 flex flex-col justify-between space-y-6">
+                  <div className="space-y-4">
+                    <div className="flex items-start justify-between gap-3">
+                      <p className="text-[10px] uppercase tracking-[0.2em] text-teal-700 font-semibold">
+                        {quickViewItem.category} · {quickViewItem.location}
+                      </p>
+                      <button
+                        type="button"
+                        onClick={() => setQuickViewItem(null)}
+                        aria-label="Close quick view"
+                        className="p-1 text-slate-400 hover:text-navy-950 cursor-pointer"
+                      >
+                        <X className="w-5 h-5" />
+                      </button>
+                    </div>
+                    <h3 className="font-serif text-2xl font-medium text-navy-950 leading-snug">
+                      {quickViewItem.title}
+                    </h3>
+                    <p className="font-serif text-2xl font-semibold text-crimson-600">
+                      {formatShopPrice(quickViewItem.priceGHS, currency)}{" "}
+                      <span className="text-xs font-sans font-normal text-slate-500">
+                        ({quickViewItem.unit})
+                      </span>
+                    </p>
+                    <p className="text-sm text-slate-600 leading-relaxed">
+                      {quickViewItem.summary}
+                    </p>
+                    <ul className="space-y-1.5 pt-2 border-t border-slate-200">
+                      {quickViewItem.specs.map((s) => (
+                        <li key={s} className="text-xs text-slate-700">
+                          — {s}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+
+                  <div className="pt-4 border-t border-slate-200">
+                    {quickViewItem.mode === "inspection" ? (
+                      <button
+                        type="button"
+                        onClick={() => {
+                          const target = quickViewItem;
+                          setQuickViewItem(null);
+                          setInspectItem(target);
+                          setInspectSubmitted(false);
+                        }}
+                        className="w-full py-3.5 px-4 bg-navy-950 hover:bg-navy-900 text-white text-xs font-semibold uppercase tracking-[0.16em] cursor-pointer"
+                      >
+                        Book Inspection / Video Walk
+                      </button>
+                    ) : (
+                      <button
+                        type="button"
+                        onClick={() => {
+                          const target = quickViewItem;
+                          setQuickViewItem(null);
+                          addToBasket(target);
+                        }}
+                        className="w-full py-3.5 px-4 bg-crimson-600 hover:bg-crimson-700 text-white text-xs font-semibold uppercase tracking-[0.16em] cursor-pointer"
+                      >
+                        Add to Quote Basket
+                      </button>
+                    )}
+                  </div>
+                </div>
+              </div>
+            </motion.div>
+          </>
+        )}
+      </AnimatePresence>
 
       {/* SLIDE-OVER QUOTE BASKET DRAWER (Blocks, Materials & Equipment) */}
       <AnimatePresence>

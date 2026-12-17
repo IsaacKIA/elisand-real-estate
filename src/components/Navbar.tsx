@@ -17,6 +17,7 @@ const ABOUT_WHO_WE_ARE = [
   { href: "/about#overview", label: "Company Overview", desc: "Our Cape Coast story since 2010" },
   { href: "/about#vision", label: "Vision, Mission & Goals", desc: "Where Elisand is going next" },
   { href: "/about#leadership", label: "Leadership & People", desc: "Ing. Elisha Donkor & our teams" },
+  { href: "/how-we-work", label: "How We Work", desc: "Staged building & written scopes" },
   { href: "/about#values", label: "Our Values & Commitments", desc: "What you can hold us to in writing" },
 ];
 
@@ -48,6 +49,17 @@ export function Navbar() {
     setActiveMenu(null);
     setMobileOpen(false);
   }, [pathname]);
+
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        setActiveMenu(null);
+        setMobileOpen(false);
+      }
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, []);
 
   const openMenu = (menu: "about" | "services") => {
     if (closeTimeout.current) clearTimeout(closeTimeout.current);

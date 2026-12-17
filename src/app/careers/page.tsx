@@ -67,19 +67,13 @@ export default function CareersPage() {
                       className="object-contain"
                     />
                   </div>
-                  <div className="absolute inset-0 bg-gradient-to-t from-navy-950/92 via-navy-950/35 to-transparent" />
-                  <div className="absolute bottom-5 left-4 right-4 text-white space-y-1.5">
-                    <p className="text-[10px] uppercase tracking-[0.18em] text-teal-100 font-semibold">
-                      Growth Path
-                    </p>
+                  <div className="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-navy-950/15 to-transparent" />
+                  <div className="absolute bottom-5 left-4 right-4 text-white space-y-1">
                     <p className="font-serif text-lg font-medium leading-snug">
                       {story.name}
                     </p>
-                    <p className="text-[11px] uppercase tracking-[0.12em] text-crimson-100 font-semibold">
+                    <p className="text-[10px] uppercase tracking-[0.16em] text-teal-100 font-semibold">
                       {story.role}
-                    </p>
-                    <p className="text-xs text-white/75 leading-relaxed pt-1">
-                      {story.quote}
                     </p>
                   </div>
                 </div>

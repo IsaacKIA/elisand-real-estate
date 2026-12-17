@@ -20,11 +20,11 @@ const CHAPTERS = [
   },
   {
     id: "02",
-    label: "Verified Land & Properties",
+    label: "Land & Properties",
     eyebrow: "Elisand Sales & Supply Desk",
     headline: "Honest land, cured blocks, and site equipment.",
     subtitle:
-      "Walk a surveyed plot in Cape Coast in person or via live video from abroad—or order properly cured blocks and hire well-serviced mixers and scaffolding straight from our yard.",
+      "Walk a surveyed plot in Cape Coast in person or via live video from abroad. You can also order properly cured blocks or hire well-serviced mixers and scaffolding straight from our yard.",
     image: "/images/land.png",
     primaryCta: { label: "Explore Sales Shop", href: "/shop" },
     secondaryCta: { label: "Diaspora Desk", href: "/diaspora" },
@@ -35,7 +35,7 @@ const CHAPTERS = [
     eyebrow: "Engineering-Led Delivery",
     headline: "Built for communities. Accounted to committees.",
     subtitle:
-      "From C.O.P Great Faith Assembly in Abura to private residences across the Central Region—clear bills of quantities, written variation orders, and daily site supervision.",
+      "From C.O.P Great Faith Assembly in Abura to private residences across the Central Region. Clear bills of quantities, written variation orders, and daily site supervision.",
     image: "/images/church-project.jpg",
     primaryCta: { label: "View Our Track Record", href: "/projects" },
     secondaryCta: { label: "Request Credentials", href: "/about#credentials" },

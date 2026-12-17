@@ -81,12 +81,12 @@ export default function AboutPage() {
               02 / Vision & Mission
             </p>
             <h2 className="font-serif text-3xl sm:text-4xl font-medium text-navy-950 leading-snug">
-              To be the firm Ghanaians call when they want to build something—and finish it.
+              To be the firm Ghanaians call when they want to build something, and finish it.
             </h2>
             <p className="text-slate-600 text-base leading-relaxed">
               Our mission is simple: plan around the money, protect the budget, supervise
-              daily with integrity, and deliver complete properties—with water, access,
-              and clean documentation—for families, diaspora owners, churches, and
+              daily with integrity, and deliver complete properties with water, access,
+              and clean documentation for families, diaspora owners, churches, and
               institutions.
             </p>
           </div>

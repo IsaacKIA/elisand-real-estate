@@ -35,7 +35,7 @@ export default function HomePage() {
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
               <div className="lg:col-span-5">
                 <p className="text-[11px] uppercase tracking-[0.22em] text-crimson-600 font-semibold mb-4">
-                  01 — The Ghana We Build In
+                  The Ghana We Build In
                 </p>
                 <h2 className="font-serif text-3xl sm:text-4xl lg:text-[2.75rem] font-medium text-navy-950 leading-[1.12] tracking-tight">
                   Most builders open with promises. We start with the truth.
@@ -44,8 +44,8 @@ export default function HomePage() {
 
               <div className="lg:col-span-7 space-y-8">
                 <p className="text-base sm:text-lg text-slate-700 leading-relaxed">
-                  Across Ghana, more than <strong>2.1 million houses stand unfinished</strong>
-                  —not because families lack vision, but because material costs move fast,
+                  Across Ghana, more than <strong>2.1 million houses stand unfinished</strong>.
+                  Not because families lack vision, but because material costs move fast,
                   plans outgrow budgets, and contractors disappear when funding pauses.
                   A good firm must do more than build fast. It must{" "}
                   <strong className="text-navy-950">
@@ -85,9 +85,9 @@ export default function HomePage() {
               </div>
             </div>
 
-            {/* Human & Urban Visual Triptych */}
-            <div className="mt-16 grid grid-cols-1 md:grid-cols-12 gap-5">
-              <div className="md:col-span-6 relative aspect-[16/10] overflow-hidden bg-surface-alt group">
+            {/* Human & Urban Visual Triptych (Balanced 3-Column Natural Framing) */}
+            <div className="mt-16 grid grid-cols-1 md:grid-cols-3 gap-6">
+              <div className="relative aspect-[4/3] overflow-hidden bg-surface-alt group">
                 <Image
                   src="/images/City%20view.png"
                   alt="Growing coastal urban development in West Africa"
@@ -96,10 +96,10 @@ export default function HomePage() {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-navy-950/75 via-transparent to-transparent" />
                 <p className="absolute bottom-4 left-5 right-5 text-white text-xs sm:text-sm font-medium">
-                  Cities are growing fast — urbanisation is projected to pass 72% by 2050.
+                  Cities are growing fast. Urbanisation is projected to pass 72% by 2050.
                 </p>
               </div>
-              <div className="md:col-span-3 relative aspect-[4/4] md:aspect-auto overflow-hidden bg-surface-alt group">
+              <div className="relative aspect-[4/3] overflow-hidden bg-surface-alt group">
                 <Image
                   src="/images/New%20House%20for%20family.png"
                   alt="Happy Ghanaian couple holding new house keys"
@@ -107,11 +107,11 @@ export default function HomePage() {
                   className="object-cover object-top group-hover:scale-105 transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-navy-950/75 via-transparent to-transparent" />
-                <p className="absolute bottom-4 left-4 right-4 text-white text-xs font-medium">
-                  Keys in hand — built to finish.
+                <p className="absolute bottom-4 left-5 right-5 text-white text-xs sm:text-sm font-medium">
+                  Keys in hand. Planned properly and built to finish.
                 </p>
               </div>
-              <div className="md:col-span-3 relative aspect-[4/4] md:aspect-auto overflow-hidden bg-surface-alt group">
+              <div className="relative aspect-[4/3] overflow-hidden bg-surface-alt group">
                 <Image
                   src="/images/Own%20a%20property%20now.png"
                   alt="Couple celebrating moving into their finished home"
@@ -119,8 +119,8 @@ export default function HomePage() {
                   className="object-cover object-top group-hover:scale-105 transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-navy-950/75 via-transparent to-transparent" />
-                <p className="absolute bottom-4 left-4 right-4 text-white text-xs font-medium">
-                  Peace of mind on moving day.
+                <p className="absolute bottom-4 left-5 right-5 text-white text-xs sm:text-sm font-medium">
+                  Real peace of mind on moving day.
                 </p>
               </div>
             </div>
@@ -135,7 +135,7 @@ export default function HomePage() {
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
               <div className="max-w-2xl">
                 <p className="text-[11px] uppercase tracking-[0.22em] text-teal-700 font-semibold mb-3">
-                  02 — What We Do
+                  What We Do
                 </p>
                 <h2 className="font-serif text-3xl sm:text-4xl lg:text-[2.75rem] font-medium text-navy-950 tracking-tight leading-[1.1]">
                   One accountable firm from bare plot to finished property.
@@ -162,7 +162,7 @@ export default function HomePage() {
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
               <div className="max-w-2xl">
                 <p className="text-[11px] uppercase tracking-[0.22em] text-crimson-600 font-semibold mb-3">
-                  03 — Elisand Sales & Supply Shop
+                  Sales & Supply Shop
                 </p>
                 <h2 className="font-serif text-3xl sm:text-4xl font-medium text-navy-950 tracking-tight">
                   Verified land, modern homes, cured blocks & site equipment.
@@ -222,7 +222,7 @@ export default function HomePage() {
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
               <div className="max-w-2xl">
                 <p className="text-[11px] uppercase tracking-[0.22em] text-teal-700 font-semibold mb-3">
-                  04 — Selected Track Record
+                  Selected Track Record
                 </p>
                 <h2 className="font-serif text-3xl sm:text-4xl font-medium text-navy-950 tracking-tight">
                   Proof matters more than promises.
@@ -300,7 +300,7 @@ export default function HomePage() {
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end mb-10">
               <div className="lg:col-span-7">
                 <p className="text-[11px] uppercase tracking-[0.22em] text-crimson-600 font-semibold mb-3">
-                  05 — From Bare Plot to Handover
+                  From Bare Plot to Handover
                 </p>
                 <h2 className="font-serif text-3xl sm:text-4xl lg:text-[2.75rem] font-medium text-navy-950 tracking-tight leading-[1.1]">
                   One steady team from the first survey peg to the front door key.
@@ -323,7 +323,7 @@ export default function HomePage() {
           <ArchitecturalReveal>
             <div className="max-w-2xl mb-10 pt-4">
               <h3 className="font-serif text-2xl sm:text-3xl font-medium text-navy-950 tracking-tight">
-                Build in four protected stages—and finish each stage properly.
+                Build in four protected stages, and finish each stage properly.
               </h3>
               <p className="text-slate-600 mt-2.5 text-base leading-relaxed">
                 Select each stage below to see how we seal and sign off your structure so
@@ -342,10 +342,10 @@ export default function HomePage() {
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
               <div className="lg:col-span-6 space-y-6">
                 <p className="text-[11px] uppercase tracking-[0.22em] text-teal-700 font-semibold">
-                  06 — Building from Abroad
+                  Building from Abroad
                 </p>
                 <h2 className="font-serif text-3xl sm:text-4xl font-medium text-navy-950 tracking-tight leading-[1.12]">
-                  See your site clearly—even from 5,000 miles away.
+                  See your site clearly, even from 5,000 miles away.
                 </h2>
                 <p className="text-slate-600 text-base leading-relaxed">
                   Whether you are in Cape Coast, Accra, London, or Houston, you should
@@ -396,10 +396,10 @@ export default function HomePage() {
           <ArchitecturalReveal>
             <div className="max-w-2xl mb-12">
               <p className="text-[11px] uppercase tracking-[0.22em] text-crimson-600 font-semibold mb-3">
-                07 — Who We Serve
+                Who We Serve
               </p>
               <h2 className="font-serif text-3xl sm:text-4xl font-medium text-navy-950 tracking-tight">
-                Different budgets, different goals—one steady standard.
+                Different budgets, different goals. One steady standard.
               </h2>
             </div>
             <ClientProfileSwitcher />
@@ -417,7 +417,7 @@ export default function HomePage() {
             <blockquote className="font-serif text-2xl sm:text-4xl font-normal text-white leading-[1.3] tracking-tight">
               “We started in 2010 with one idea: that a well-built house or building
               should not depend on who you know. We built Elisand to be the firm you can
-              call when you only have a plot and a dream—and still trust when you are
+              call when you only have a plot and a dream, and still trust when you are
               handing over keys, a church door, or a water tap.”
             </blockquote>
             <div className="mt-10 pt-6 border-t border-white/15 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
