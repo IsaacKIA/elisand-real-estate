@@ -18,14 +18,12 @@ const ABOUT_WHO_WE_ARE = [
   { href: "/about#vision", label: "Vision, Mission & Goals", desc: "Where Elisand is going next" },
   { href: "/about#leadership", label: "Leadership & People", desc: "Ing. Elisha Donkor & our teams" },
   { href: "/how-we-work", label: "How We Work", desc: "Staged building & written scopes" },
-  { href: "/about#values", label: "Our Values & Commitments", desc: "What you can hold us to in writing" },
 ];
 
 const ABOUT_IMPACT_LINKS = [
   { href: "/about#community", label: "Community & Training", desc: "Donkese Festival, UCC & interns" },
   { href: "/about#credentials", label: "Corporate Credentials", desc: "Incorporation, TCC, SSNIT & GhIE" },
   { href: "/careers", label: "Work with Us (Careers)", desc: "Open roles, artisans & internships" },
-  { href: "/publications", label: "Publications & Guides", desc: "Building guides & company dossiers" },
 ];
 
 export function Navbar() {
@@ -348,11 +346,11 @@ export function Navbar() {
                       <ArrowRight className="w-3.5 h-3.5" />
                     </Link>
                     <Link
-                      href="/how-we-work"
+                      href="/about"
                       onClick={() => setActiveMenu(null)}
                       className="text-xs font-medium text-slate-500 hover:text-navy-950"
                     >
-                      How We Work →
+                      Full Profile →
                     </Link>
                   </div>
                 </div>

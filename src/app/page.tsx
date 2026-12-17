@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { ArrowRight } from "lucide-react";
-import { COMPANY, PROJECTS, COMMITMENTS, HOME_FAQS } from "@/data/elisand";
+import { COMPANY, PROJECTS, HOME_FAQS } from "@/data/elisand";
 import { SHOP_ITEMS, formatShopPrice } from "@/data/shop";
 import { EditorialHero } from "@/components/EditorialHero";
 import { ServicesEditorialIndex } from "@/components/ServicesEditorialIndex";
@@ -354,18 +354,7 @@ export default function HomePage() {
                   walks whenever you ask.
                 </p>
 
-                <ul className="space-y-2.5 pt-2 border-t border-slate-200">
-                  {COMMITMENTS.slice(0, 4).map((item) => (
-                    <li
-                      key={item}
-                      className="text-sm text-navy-950 font-medium pt-1.5"
-                    >
-                      — {item}
-                    </li>
-                  ))}
-                </ul>
-
-                <div className="pt-4 flex flex-wrap gap-4">
+                <div className="pt-2 flex flex-wrap gap-4">
                   <Link
                     href="/diaspora"
                     className="px-6 py-3.5 bg-navy-950 hover:bg-navy-900 text-white text-xs font-semibold uppercase tracking-[0.16em] inline-flex items-center gap-2 transition-colors"

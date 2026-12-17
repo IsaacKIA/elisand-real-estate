@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { ArrowRight, Check } from "lucide-react";
-import { COMPANY, CREDENTIALS, COMMITMENTS } from "@/data/elisand";
+import { COMPANY, CREDENTIALS } from "@/data/elisand";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -168,29 +168,28 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* 4. OUR VALUES & WRITTEN COMMITMENTS */}
-      <section
-        id="values"
-        className="scroll-mt-24 py-16 lg:py-24 bg-navy-950 text-white"
-      >
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-          <p className="text-[11px] uppercase tracking-[0.22em] text-teal-100 font-semibold mb-3">
-            04 / Our Values & Commitments
-          </p>
-          <h2 className="font-serif text-3xl sm:text-4xl font-medium">
-            {COMPANY.tagline}
-          </h2>
-          <ul className="mt-10 border-t border-white/15 divide-y divide-white/10">
-            {COMMITMENTS.map((item) => (
-              <li
-                key={item}
-                className="py-4 flex items-start gap-3.5 text-sm sm:text-base text-white/90"
-              >
-                <Check className="w-4 h-4 text-teal-100 mt-1 shrink-0" />
-                <span>{item}</span>
-              </li>
-            ))}
-          </ul>
+      {/* 4. OUR VALUES BANNER (Links to Full Written Commitments on How We Work) */}
+      <section className="py-16 bg-navy-950 text-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+          <div className="max-w-2xl space-y-2">
+            <p className="text-[11px] uppercase tracking-[0.22em] text-teal-100 font-semibold">
+              Our Standard
+            </p>
+            <h2 className="font-serif text-3xl sm:text-4xl font-medium">
+              {COMPANY.tagline}
+            </h2>
+            <p className="text-white/70 text-sm sm:text-base">
+              Written scopes, milestone-tied payments, written variation orders, and
+              honest delay notices on every build.
+            </p>
+          </div>
+          <Link
+            href="/how-we-work"
+            className="px-7 py-4 bg-crimson-600 hover:bg-crimson-700 text-white text-xs font-semibold uppercase tracking-[0.16em] inline-flex items-center gap-2 shrink-0 transition-colors"
+          >
+            Read Our 7 Written Commitments
+            <ArrowRight className="w-4 h-4" />
+          </Link>
         </div>
       </section>
 
