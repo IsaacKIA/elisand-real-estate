@@ -85,9 +85,10 @@ export function ClientProfileSwitcher() {
                   {current.highlights.map((item) => (
                     <li
                       key={item}
-                      className="text-xs sm:text-sm font-medium text-navy-950"
+                      className="text-xs sm:text-sm font-medium text-navy-950 flex items-center gap-2.5"
                     >
-                      — {item}
+                      <span className="w-1.5 h-1.5 bg-crimson-600 shrink-0" />
+                      <span>{item}</span>
                     </li>
                   ))}
                 </ul>

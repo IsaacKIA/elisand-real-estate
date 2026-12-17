@@ -18,7 +18,7 @@ export function Footer() {
             </h2>
             <p className="text-white/70 mt-4 text-base leading-relaxed">
               Whether you have a bare plot in Cape Coast, a church committee planning in
-              stages, or you are building from abroad—call us or book a visit.
+              stages, or you are building from abroad, call us or book a visit.
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-3.5 shrink-0">

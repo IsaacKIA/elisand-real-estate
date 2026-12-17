@@ -36,7 +36,7 @@ export function BuildPlanner() {
         }
       : {
           title: "02. Budget-First Design & 3D Views",
-          detail: `We design a practical ${projectType.toLowerCase()} layout that fits your budget—with 3D visualisations before laying a block.`,
+          detail: `We design a practical ${projectType.toLowerCase()} layout that fits your budget, with 3D visualisations before laying a block.`,
         },
     pace === "Staged (As Funds Come)"
       ? {

@@ -59,9 +59,9 @@ export const SERVICES: ServiceItem[] = [
     userGoal: "Build or renovate",
     tagline: "Planned around your budget, built in protected stages, and finished properly.",
     summary:
-      "Residential homes, churches, commercial buildings, renovations, and daily site supervision—with clear milestone pricing.",
+      "Residential homes, churches, commercial buildings, renovations, and daily site supervision with clear milestone pricing.",
     description:
-      "Too many buildings in Ghana stall halfway because plans outgrow budgets or contractors lose control on site. We build residential, commercial, and institutional structures in clear, protected stages—supervised daily, documented with photos, and priced honestly before work starts.",
+      "Too many buildings in Ghana stall halfway because plans outgrow budgets or contractors lose control on site. We build residential, commercial, and institutional structures in clear, protected stages. Every build is supervised daily, documented with photos, and priced honestly before work starts.",
     image: "/images/site-supervision.jpg",
     icon: "building",
     ctaLabel: "Book a Site Walk",
@@ -84,7 +84,7 @@ export const SERVICES: ServiceItem[] = [
       },
       {
         title: "Build with daily supervision",
-        detail: "Our site team checks mix ratios, alignment, and quality every day—and sends regular photo updates.",
+        detail: "Our site team checks mix ratios, alignment, and quality every day, and sends regular photo updates.",
       },
       {
         title: "Inspect and hand over",
@@ -114,7 +114,7 @@ export const SERVICES: ServiceItem[] = [
     shortTitle: "Architectural Design",
     category: "Plan & Build",
     userGoal: "Plan your building",
-    tagline: "Design to the budget, not just the dream—because a plan you cannot finish is not a good plan.",
+    tagline: "Design to the budget, not just the dream. A plan you cannot finish is not a good plan.",
     summary:
       "Practical building plans, 3D visualisations, interior/exterior layouts, and structural drawing coordination.",
     description:
@@ -151,11 +151,11 @@ export const SERVICES: ServiceItem[] = [
     faqs: [
       {
         q: "Can you design a house I can expand later?",
-        a: "Absolutely. Many families start with a ground floor and plan for an upper floor later—we engineer the foundation and staircase layout from day one so future expansion is seamless.",
+        a: "Yes. Many families start with a ground floor and plan for an upper floor later. We engineer the foundation and staircase layout from day one so future expansion is straightforward.",
       },
       {
         q: "Do I have to use Elisand for construction if you design my plans?",
-        a: "No—you own your drawings. Of course, when we design and build together, there is zero finger-pointing between the designer and the site team.",
+        a: "No. You own your drawings. Of course, when we design and build together, there is zero finger-pointing between the designer and the site team.",
       },
     ],
   },
@@ -165,7 +165,7 @@ export const SERVICES: ServiceItem[] = [
     shortTitle: "Blocks & Materials",
     category: "Plan & Build",
     userGoal: "Buy quality materials",
-    tagline: "Consistent, strong blocks and dependable material supply—without market guesswork.",
+    tagline: "Consistent, strong blocks and dependable material supply without market guesswork.",
     summary:
       "In-house concrete block production and reliable construction material supply for Elisand sites and external buyers.",
     description:
@@ -176,14 +176,14 @@ export const SERVICES: ServiceItem[] = [
     deliverables: [
       "Uniform, properly cured solid and hollow sandcrete blocks",
       "Bulk supply for residential builds, estates, and institutional sites",
-      "Consistent mix ratios and proper curing—no brittle shortcuts",
+      "Consistent mix ratios and proper curing with no brittle shortcuts",
       "Coordinated site delivery in Cape Coast and the Central Region",
       "Core construction material sourcing to reduce site downtime",
     ],
     process: [
       {
         title: "Send your quantities or drawing",
-        detail: "Tell us your block size and count—or share your plan and we will help estimate what you need.",
+        detail: "Tell us your block size and count, or share your plan and we will help estimate what you need.",
       },
       {
         title: "Clear quote and schedule",
@@ -206,7 +206,7 @@ export const SERVICES: ServiceItem[] = [
       },
       {
         q: "How do you make sure blocks are strong?",
-        a: "Strength comes down to the right sand-to-cement ratio, proper compaction, and patient curing with water—never rushing green blocks onto a truck.",
+        a: "Strength comes down to the right sand-to-cement ratio, proper compaction, and patient water curing. We never rush uncured blocks onto a truck.",
       },
     ],
   },
@@ -220,7 +220,7 @@ export const SERVICES: ServiceItem[] = [
     summary:
       "Land and property sales, brokerage, acquisition support, and development guidance in Cape Coast and beyond.",
     description:
-      "Buying land or property in Ghana should not feel like a gamble. We guide buyers, families, and investors through land acquisition, property brokerage, and development—focusing on verified ownership, practical locations, and long-term value.",
+      "Buying land or property in Ghana should not feel like a gamble. We guide buyers, families, and investors through land acquisition, property brokerage, and development, focusing on verified ownership, practical locations, and long-term value.",
     image: "/images/Buy%20your%20house%20now.png",
     icon: "home",
     ctaLabel: "Explore Property Options",
@@ -263,7 +263,7 @@ export const SERVICES: ServiceItem[] = [
     shortTitle: "Mortgage Facilitation",
     category: "Property & Finance",
     userGoal: "Finance a purchase",
-    tagline: "Practical help navigating housing finance and preparing bank-ready applications.",
+    tagline: "Practical help with housing finance and preparing bank-ready mortgage applications.",
     summary:
       "Guidance on mortgage readiness, documentation, and preparing applications with lending institutions.",
     description:
@@ -299,7 +299,7 @@ export const SERVICES: ServiceItem[] = [
     faqs: [
       {
         q: "Does Elisand lend money directly?",
-        a: "No—we are not a bank. We facilitate the process by helping you prepare bank-ready technical documents and guiding your application with lending institutions.",
+        a: "No, we are not a bank. We facilitate the process by helping you prepare bank-ready technical documents and guiding your application with lending institutions.",
       },
     ],
   },
@@ -313,7 +313,7 @@ export const SERVICES: ServiceItem[] = [
     summary:
       "Hydrogeological site surveys, manual and mechanised borehole drilling, overhead tanks, and water treatment.",
     description:
-      "Reliable water is essential both during construction and once a family or congregation moves in. We handle the full water journey—from surveying your plot for the best water point to drilling, mechanising, elevated tank installation, and water treatment.",
+      "Reliable water is essential both during construction and once a family or congregation moves in. We handle the full water process, from surveying your plot for the best water point to drilling, mechanising, elevated tank installation, and water treatment.",
     image: "/images/borehole-compound.jpg",
     icon: "droplets",
     ctaLabel: "Book a Water Survey",
@@ -346,7 +346,7 @@ export const SERVICES: ServiceItem[] = [
     faqs: [
       {
         q: "Should I drill my borehole before or after building?",
-        a: "Doing it early is often smartest—it gives your construction crew clean water for mixing concrete and curing blocks, saving money on water tankers.",
+        a: "Doing it early is often smartest. It gives your construction crew clean water for mixing concrete and curing blocks, saving money on water tankers.",
       },
     ],
   },
@@ -360,7 +360,7 @@ export const SERVICES: ServiceItem[] = [
     summary:
       "Compound layout design, interlocking pavers, drainage, gardens, lawns, and outdoor finishing.",
     description:
-      "A good compound does more than look neat—it channels rainwater away from your foundation, keeps dust out of your rooms, and gives your family or congregation a welcoming outdoor space. We design and build practical, low-maintenance grounds suited to Ghana's coastal and tropical climate.",
+      "A good compound does more than look neat. It channels rainwater away from your foundation, keeps dust out of your rooms, and gives your family or congregation a welcoming outdoor space. We design and build practical, low-maintenance grounds suited to Ghana's coastal and tropical climate.",
     image: "/images/borehole-compound.jpg",
     icon: "trees",
     ctaLabel: "Plan Your Compound",
@@ -402,7 +402,7 @@ export const SERVICES: ServiceItem[] = [
     shortTitle: "Design Training",
     category: "Site, Water & People",
     userGoal: "Learn practical drafting",
-    tagline: "Practical drawing experience for students and interns—built on real sites, not just classrooms.",
+    tagline: "Practical drawing experience for students and interns, built on real sites instead of classrooms alone.",
     summary:
       "Hands-on architectural drafting, 3D modelling, and site-aware design mentorship for young Ghanaians.",
     description:
@@ -480,7 +480,7 @@ export const STAGED_BUILDING = [
     name: "Roof",
     title: "Weathertight and secure",
     budgetShare: "Stage 3",
-    protection: "Fully covered structure—safe to pause if needed",
+    protection: "Fully covered structure, safe to pause if needed",
     summary:
       "Once the roof is on, your investment is sheltered from sun and coastal rain. You can pause safely here while planning finishes.",
     whatYouGet: [
@@ -497,7 +497,7 @@ export const STAGED_BUILDING = [
     budgetShare: "Stage 4",
     protection: "Snag-checked and backed by our defects period",
     summary:
-      "Plumbing, electrical, plastering, tiling, painting, borehole water, and compound landscaping—finished cleanly to handover.",
+      "Plumbing, electrical, plastering, tiling, painting, borehole water, and compound landscaping, finished cleanly to handover.",
     whatYouGet: [
       "First & second fix electrical and plumbing",
       "Plastering, ceilings, tiling, doors & painting",
@@ -527,7 +527,7 @@ export const CLIENT_PROFILES = [
     label: "Diaspora Owners",
     image: "/images/Family%20Housing%20need.png",
     headline: "Building from abroad shouldn’t require blind faith.",
-    body: "Whether you are in the UK, US, Europe, or Canada, you need an accountable firm—not a relative juggling artisans on your behalf. We send regular photo and written progress reports and tie every payment strictly to completed stages.",
+    body: "Whether you are in the UK, US, Europe, or Canada, you need an accountable firm, not a relative juggling artisans on your behalf. We send regular photo and written progress reports and tie every payment strictly to completed stages.",
     highlights: [
       "Scheduled written & photo progress reports",
       "Milestone-based payments tied to verified work",
@@ -541,7 +541,7 @@ export const CLIENT_PROFILES = [
     label: "Churches & Communities",
     image: "/images/church-project.jpg",
     headline: "Built for congregations, documented for committees.",
-    body: "We understand how church and community projects are funded—through phased contributions and careful stewardship. We plan around committee approvals and keep clean financial and site records every elder or member can follow.",
+    body: "We understand how church and community projects are funded through phased contributions and careful stewardship. We plan around committee approvals and keep clean financial and site records every elder or member can follow.",
     highlights: [
       "Phased schedules aligned to contribution cycles",
       "Clear bills of quantities for committee review",
@@ -649,7 +649,7 @@ export const PROJECTS: ProjectItem[] = [
     title: "C.O.P Great Faith Assembly",
     type: "Church & Institutional",
     location: "Abura, Cape Coast",
-    client: "Church of Pentecost — Great Faith Assembly",
+    client: "Church of Pentecost, Great Faith Assembly",
     year: "2025",
     status: "Ongoing",
     image: "/images/church-project.jpg",
@@ -672,7 +672,7 @@ export const PROJECTS: ProjectItem[] = [
     status: "Completed",
     image: "/images/hero-home.jpg",
     summary:
-      "Designed to budget and delivered across four protected stages—from foundation and blockwork through roofing, interior finishes, and paved compound.",
+      "Designed to budget and delivered across four protected stages, from foundation and blockwork through roofing, interior finishes, and paved compound.",
     highlights: [
       "Complete architectural design + full construction delivery",
       "Built using Elisand-supplied cured sandcrete blocks",
@@ -735,7 +735,7 @@ export const HOME_FAQS = [
   },
   {
     q: "Can I build my house in stages as my funds come in?",
-    a: "Yes. Most Ghanaian families build over time, and Elisand designs specifically for that reality. We structure projects into four complete, protected stages—Foundation, Shell, Roof, and Finishes—so pausing between stages never leaves your walls or concrete exposed to rain and deterioration.",
+    a: "Yes. Most Ghanaian families build over time, and Elisand plans specifically for that reality. We structure projects into four complete, protected stages (Foundation, Shell, Roof, and Finishes) so pausing between stages never leaves your walls or concrete exposed to rain and deterioration.",
   },
   {
     q: "Does Elisand sell verified land, concrete blocks, and construction equipment in Cape Coast?",
@@ -743,7 +743,7 @@ export const HOME_FAQS = [
   },
   {
     q: "How do you prevent surprise extra costs when building material prices change?",
-    a: "First, producing our own sandcrete blocks and managing materials directly gives us tighter control over price and availability. Second, we operate a strict written variation order rule: no extra work begins—and no extra cedi is charged—until we explain the exact cause and cost in writing and you approve it.",
+    a: "First, producing our own sandcrete blocks and managing materials directly gives us tighter control over price and availability. Second, we operate a strict written variation order rule: no extra work begins and no extra cedi is charged until we explain the exact cause and cost in writing and you approve it.",
   },
   {
     q: "Who leads Elisand Real Estate Co. Ltd. and where is your office located?",

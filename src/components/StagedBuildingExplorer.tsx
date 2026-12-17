@@ -62,7 +62,7 @@ export function StagedBuildingExplorer() {
           >
             <div className="lg:col-span-6 space-y-4">
               <p className="text-[11px] uppercase tracking-[0.2em] text-teal-700 font-semibold">
-                Protection Guarantee — {current.protection}
+                Protection Guarantee: {current.protection}
               </p>
               <h3 className="font-serif text-2xl sm:text-3xl font-medium text-navy-950 leading-snug">
                 {current.step}. {current.name}: {current.title}

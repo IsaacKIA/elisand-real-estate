@@ -169,7 +169,7 @@ export function ShopCatalogJsonLd() {
   const data = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    name: "Elisand Sales Shop — Land, Properties, Blocks & Construction Equipment",
+    name: "Elisand Sales Shop: Land, Properties, Blocks & Construction Equipment",
     url: `${BASE_URL}/shop`,
     numberOfItems: SHOP_ITEMS.length,
     itemListElement: SHOP_ITEMS.map((item, idx) => ({

@@ -62,7 +62,7 @@ export const SHOP_ITEMS: ShopItem[] = [
   // LAND & PLOTS
   {
     id: "land-cctu-corridor",
-    title: "Serviced Residential Plot — CCTU Corridor",
+    title: "Serviced Residential Plot, CCTU Corridor",
     category: "Land & Plots",
     mode: "inspection",
     listingType: "For Sale",
@@ -74,11 +74,11 @@ export const SHOP_ITEMS: ShopItem[] = [
     badge: "Site Plan & Indenture Ready",
     specs: ["70 × 100 ft demarcated", "Graded access road", "Electricity & water nearby", "Litigation-free check"],
     summary:
-      "Flat, dry, cleanly pillar-demarcated residential plot in a fast-growing Cape Coast neighbourhood—ideal for a family home or staged build.",
+      "Flat, dry, cleanly pillar-demarcated residential plot in a fast-growing Cape Coast neighbourhood. Ideal for a family home or staged build.",
   },
   {
     id: "land-elmina-ridge",
-    title: "Coastal Breeze Double Plot — Elmina Road",
+    title: "Coastal Breeze Double Plot, Elmina Road",
     category: "Land & Plots",
     mode: "inspection",
     listingType: "For Sale",
@@ -106,16 +106,16 @@ export const SHOP_ITEMS: ShopItem[] = [
     badge: "Commercial & Church Suitable",
     specs: ["0.5 Acre highway frontage", "High-visibility access", "Suitable for church, school, or offices"],
     summary:
-      "Well-positioned half-acre roadside parcel with clear demarcation—inspected by our engineering team for straightforward foundation work.",
+      "Well-positioned half-acre roadside parcel with clear demarcation, inspected by our engineering team for straightforward foundation work.",
   },
   {
     id: "land-central-acreage",
-    title: "Estate & Development Acreage — Central Region",
+    title: "Estate & Development Acreage, Central Region",
     category: "Land & Plots",
     mode: "inspection",
     listingType: "For Sale",
     status: "Available",
-    location: "Cape Coast — Winneba Corridor",
+    location: "Cape Coast / Winneba Corridor",
     priceGHS: 420000,
     unit: "per 2-acre development block",
     image: "/images/land%204.png",
@@ -156,7 +156,7 @@ export const SHOP_ITEMS: ShopItem[] = [
     badge: "Built in 4 Protected Stages",
     specs: ["4 Bedrooms + Study", "2 Living areas & balcony", "Flexible stage payments", "Full photo reporting"],
     summary:
-      "Built on your plot or an Elisand-sourced plot using our four-stage protected delivery—transparent BoQ and milestone payments.",
+      "Built on your plot or an Elisand-sourced plot using our four-stage protected delivery with a transparent BoQ and milestone payments.",
   },
 
   // BLOCKS & MATERIALS
@@ -176,7 +176,7 @@ export const SHOP_ITEMS: ShopItem[] = [
     badge: "Properly Cured",
     specs: ["Uniform compaction", "Water-cured for strength", "Ideal for foundations & load walls", "Site delivery arranged"],
     summary:
-      "Dense, properly cured 6-inch solid blocks manufactured under engineering supervision—consistent edges that save mortar and plaster.",
+      "Dense, properly cured 6-inch solid blocks manufactured under engineering supervision, with square edges that save mortar and plaster.",
   },
   {
     id: "mat-5inch-hollow",
@@ -225,7 +225,7 @@ export const SHOP_ITEMS: ShopItem[] = [
     status: "Available",
     location: "Cape Coast Equipment Yard",
     priceGHS: 650,
-    unit: "per day (hire) — sale quote available",
+    unit: "per day (hire) · sale quote available",
     defaultQty: 3,
     stepQty: 1,
     image: "/images/equipment-yard.jpg",
@@ -250,7 +250,7 @@ export const SHOP_ITEMS: ShopItem[] = [
     badge: "Safe & Rigid",
     specs: ["Heavy-duty steel frames & cross-braces", "Safer than makeshift timber", "Ideal for plastering, painting & churches"],
     summary:
-      "Clean, sturdy steel scaffolding for multi-storey homes and high church walls—keeps your artisans safe and speeds up finishing.",
+      "Clean, sturdy steel scaffolding for multi-storey homes and high church walls. Keeps your artisans safe and speeds up finishing.",
   },
   {
     id: "equip-plate-compactor",
@@ -261,7 +261,7 @@ export const SHOP_ITEMS: ShopItem[] = [
     status: "Available",
     location: "Cape Coast Equipment Yard",
     priceGHS: 480,
-    unit: "per day (hire) — sale quote available",
+    unit: "per day (hire) · sale quote available",
     defaultQty: 2,
     stepQty: 1,
     image: "/images/equipment-yard.jpg",

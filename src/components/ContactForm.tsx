@@ -29,7 +29,7 @@ export function ContactForm() {
           <Check className="w-5 h-5" />
         </div>
         <h2 className="font-serif text-2xl sm:text-3xl font-medium text-navy-950">
-          Thank you, {name || "friend"} — we have your details.
+          Thank you{name ? `, ${name}` : ""}. We have your details.
         </h2>
         <p className="text-sm text-slate-600 leading-relaxed">
           For the fastest response from our Cape Coast team or Diaspora Desk, send this
@@ -67,7 +67,7 @@ export function ContactForm() {
           Tell us about your project
         </h2>
         <p className="text-sm text-slate-500 mt-1">
-          No jargon required—just tell us where you are and what you want to build.
+          No jargon required. Just tell us where you are and what you want to build.
         </p>
       </div>
 

@@ -102,7 +102,7 @@ export function ShopMarketplace() {
       basket
         .map(
           (e) =>
-            `• ${e.item.title} (${e.item.listingType}) × ${e.qty} — Est. ${formatShopPrice(
+            `• ${e.item.title} (${e.item.listingType}) × ${e.qty} | Est. ${formatShopPrice(
               (e.item.priceGHS ?? 0) * e.qty,
               currency
             )}`
@@ -341,7 +341,7 @@ export function ShopMarketplace() {
                       >
                         <ShoppingBag className="w-4 h-4" />
                         {inBasket
-                          ? `In Quote Basket (${inBasket.qty}) — Add More`
+                          ? `In Quote Basket (${inBasket.qty}) · Add More`
                           : "Add to Quote Basket"}
                       </button>
                     )}
@@ -412,8 +412,9 @@ export function ShopMarketplace() {
                     </p>
                     <ul className="space-y-1.5 pt-2 border-t border-slate-200">
                       {quickViewItem.specs.map((s) => (
-                        <li key={s} className="text-xs text-slate-700">
-                          — {s}
+                        <li key={s} className="text-xs text-slate-700 flex items-center gap-2">
+                          <span className="w-1 h-1 bg-crimson-600 shrink-0" />
+                          <span>{s}</span>
                         </li>
                       ))}
                     </ul>
@@ -478,7 +479,7 @@ export function ShopMarketplace() {
                     Your Quote Basket
                   </h2>
                   <p className="text-xs text-slate-500 mt-0.5">
-                    Materials & Equipment — indicative estimate in {currency}
+                    Materials & Equipment · indicative estimate in {currency}
                   </p>
                 </div>
                 <button

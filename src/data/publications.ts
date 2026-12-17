@@ -196,7 +196,7 @@ export const CORPORATE_DOSSIERS = [
   },
   {
     id: "diaspora-pack",
-    title: "Building in Ghana from Abroad — Client Starter Pack",
+    title: "Building in Ghana from Abroad: Client Starter Pack",
     format: "Diaspora Guide · Sample Progress Report",
     summary:
       "Includes our milestone payment structure, sample dated site progress sheet, and how to schedule a live video walk of a Cape Coast plot.",
@@ -217,7 +217,7 @@ export interface CareerOpening {
 
 export const CAREER_BENEFITS = [
   "Practical hands-on engineering, site supervision, and architectural studio mentorship",
-  "Clear growth pathways—artisans and interns grow into supervisors and project leads",
+  "Clear growth pathways where artisans and interns grow into supervisors and project leads",
   "Respectful, fair dealing and timely compensation for every worker on site",
   "Structured Internship & National Service tracks for CCTU, UCC, and technical graduates",
   "Safe, disciplined site standards with proper equipment and protective gear",

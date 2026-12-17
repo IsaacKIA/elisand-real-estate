@@ -10,7 +10,7 @@ export function DiasporaReportPreview() {
             Elisand Site Progress Sheet · Sample
           </p>
           <p className="font-serif text-lg font-medium text-navy-950 mt-0.5">
-            Stage 02 (Shell & Ring Beam) — Week 6
+            Stage 02 (Shell & Ring Beam) · Week 6
           </p>
         </div>
         <span className="text-[11px] uppercase tracking-[0.16em] font-semibold text-teal-700 border border-teal-700/30 px-2.5 py-1">
